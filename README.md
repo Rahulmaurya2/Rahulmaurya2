@@ -104,7 +104,7 @@ Currently working on developing and managing Arre Play, a free online gaming pla
 - Working on responsive UI and gameplay experiences.
 - Improving usability, performance, and overall product quality.
 
-**Technologies:** Add the actual project stack here.
+**Technologies:** Cloudflare, Next.js, Turbopack, Priority Hints, AMP, Google Ad Traffic Quality, IndexDB, complex state management, React, CI/CD, E2E testing.
 
 ### 2. CertDigital | Web3 Certificate Platform
 
