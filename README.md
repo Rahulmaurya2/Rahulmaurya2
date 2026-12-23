@@ -106,7 +106,9 @@ Currently working on developing and managing Arre Play, a free online gaming pla
 
 **Technologies:** Cloudflare, Next.js, Turbopack, Priority Hints, AMP, Google Ad Traffic Quality, IndexDB, complex state management, React, CI/CD, E2E testing.
 
-### 2. CertDigital | Web3 Certificate Platform
+### 2. Earnmark | Web3 Certificate Platform
+
+🌐 **Live Website:** [Earnmark](https://www.earnmark.com/)
 
 A Web3-based digital certificate platform that enables organizations to create, manage, and distribute blockchain-backed certificates.
 
